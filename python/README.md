@@ -1,6 +1,6 @@
 # Nashville Housing Data Cleaning in Python
 
-This folder rebuilds my SQL Server cleaning project (`SQL-Data cleaning portfolio.sql`, one folder up) in Python with pandas. It uses the same Nashville housing dataset of 56,477 property sales.
+This folder rebuilds my SQL Server cleaning project, as a Jupyter notebook, (`SQL-Data cleaning portfolio.sql`, one folder up) in Python with pandas. It uses the same Nashville housing dataset of 56,477 property sales.
 
 ## What the script does
 
@@ -25,15 +25,13 @@ Median sale prices rose every year, from $180,000 in 2013 to $229,535 in 2016. T
 
 ![Median sale price by year](output/median_price_by_year.png)
 
-## How to run it
+## Files
 
-```
-pip install -r requirements.txt
-python clean_nashville_housing.py
-```
+- **[Nashville_Housing_Data_Cleaning.ipynb](Nashville_Housing_Data_Cleaning.ipynb):** Jupyter notebook that runs one cleaning step per cell, with results shown under each step
+- **clean_nashville_housing.py:** the same cleaning as a script that runs in one go: `python clean_nashville_housing.py`
 
-The script reads the Excel file in the folder above and saves its results in `output`.
+Both read the Excel file in the folder above. Install the libraries with `pip install -r requirements.txt`.
 
 ## Tools
 
-Python, pandas, matplotlib
+Python, pandas, matplotlib, Jupyter Notebook
