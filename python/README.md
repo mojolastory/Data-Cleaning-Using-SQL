@@ -1,6 +1,6 @@
 # Nashville Housing Data Cleaning in Python
 
-This folder rebuilds my SQL Server cleaning project, as a Jupyter notebook, (`SQL-Data cleaning portfolio.sql`, one folder up) in Python with pandas. It uses the same Nashville housing dataset of 56,477 property sales.
+This folder rebuilds my SQL Server cleaning project (`SQL-Data cleaning portfolio.sql`, one folder up) in Python with pandas, as a Jupyter notebook. It uses the same Nashville housing dataset of 56,477 property sales.
 
 ## What the script does
 
